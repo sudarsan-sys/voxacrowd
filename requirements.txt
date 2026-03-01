@@ -1,0 +1,22 @@
+# Core Machine Learning & Vision
+tensorflow==2.18.0
+opencv-python==4.13.0.92
+keras==3.8.0
+imutils==0.5.4
+
+# Data Processing & Math
+numpy==2.4.2
+pandas==3.0.1
+scipy==1.17.1
+h5py==3.12.1
+
+# Visualization
+matplotlib==3.10.8
+tensorboard==2.18.0
+
+# Image Handling
+Pillow==12.1.1
+
+# Utilities
+requests==2.32.3
+Markdown==3.7
